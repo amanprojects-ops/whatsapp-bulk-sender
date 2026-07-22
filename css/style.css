@@ -1,0 +1,312 @@
+/* ==========================================================================
+   AmanProjects WhatsApp Sender Studio - MDBootstrap UI Kit (Dark Theme)
+   ========================================================================== */
+
+body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    min-height: 100vh;
+}
+
+/* Custom Overrides for MDBootstrap */
+.form-outline .form-control {
+    font-weight: 500;
+}
+.form-outline .form-label {
+    font-weight: 500;
+}
+
+.mode-pills .nav-link {
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: var(--mdb-secondary-text);
+}
+.mode-pills .nav-link.active {
+    background-color: #198754;
+    border-color: #198754;
+    box-shadow: 0 4px 9px -4px #198754;
+}
+
+.emoji-btn {
+    transition: transform 0.2s;
+}
+.emoji-btn:hover {
+    transform: scale(1.2);
+}
+
+/* ==========================================================================
+   WhatsApp Phone Preview & Custom Mockups (Retained Custom Styles)
+   ========================================================================== */
+.wa-phone-mockup {
+    display: flex;
+    flex-direction: column;
+}
+
+.wa-phone-header {
+    background: #1f2c34;
+    padding: 0.75rem 0.85rem;
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+}
+
+.wa-avatar {
+    width: 34px;
+    height: 34px;
+    background: #25d366;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    color: #000;
+}
+
+.wa-contact-info h4 {
+    font-size: 0.825rem;
+    color: #e9edef;
+}
+
+.wa-contact-info p {
+    font-size: 0.675rem;
+    color: #25d366;
+}
+
+.wa-chat-body {
+    flex: 1;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.wa-chat-bubble {
+    align-self: flex-end;
+    background: #005c4b;
+    color: #e9edef;
+    padding: 0.65rem;
+    border-radius: 10px 0px 10px 10px;
+    max-width: 92%;
+    word-break: break-word;
+    font-size: 0.825rem;
+    line-height: 1.4;
+}
+
+.wa-preview-image {
+    width: 100%;
+    max-height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 0.5rem;
+}
+
+.wa-chat-bubble pre {
+    white-space: pre-wrap;
+    font-family: inherit;
+    margin-bottom: 0;
+}
+
+.wa-chat-footer-text {
+    margin-top: 0.4rem;
+    padding-top: 0.35rem;
+    border-top: 1px dashed rgba(255, 255, 255, 0.2);
+    font-size: 0.7rem;
+    color: rgba(233, 237, 239, 0.75);
+    font-style: italic;
+}
+
+/* WhatsApp Interactive Action Buttons */
+.wa-chat-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    margin-top: 0.5rem;
+    padding-top: 0.4rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.wa-chat-btn {
+    background: rgba(0, 0, 0, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    color: #3b82f6;
+    padding: 0.4rem 0.6rem;
+    border-radius: 6px;
+    font-size: 0.775rem;
+    font-weight: 700;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+}
+
+/* WhatsApp Interactive Poll Voting Card */
+.wa-poll-box {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-top: 0.4rem;
+}
+
+.wa-poll-option {
+    background: rgba(0, 0, 0, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 6px;
+    padding: 0.45rem 0.75rem;
+    font-size: 0.775rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #e9edef;
+}
+
+.wa-poll-circle {
+    width: 14px;
+    height: 14px;
+    border: 2px solid #25d366;
+    border-radius: 50%;
+}
+
+.wa-chat-meta {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 0.25rem;
+    margin-top: 0.3rem;
+    font-size: 0.625rem;
+    color: rgba(241, 241, 241, 0.6);
+}
+
+.wa-ticks {
+    color: #53bdeb;
+}
+
+/* Builder Sections Custom Highlights */
+.button-builder-section, .list-builder-section, .poll-builder-section {
+    background: rgba(37, 211, 102, 0.02);
+}
+
+.button-row, .list-section-card {
+    background: var(--mdb-surface-color);
+    border: 1px solid var(--mdb-border-color);
+    border-radius: 8px;
+    padding: 0.75rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.button-grid {
+    display: grid;
+    grid-template-columns: 140px 1fr 1fr;
+    gap: 0.75rem;
+}
+@media (max-width: 600px) {
+    .button-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.list-row-item {
+    display: grid;
+    grid-template-columns: 1fr 120px 40px;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.05);
+}
+::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+/* Toast container override */
+.toast-container {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+.toast {
+    background: #161b22;
+    border: 1px solid #25d366;
+    color: #fff;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+/* ==========================================================================
+   AmanProjects Watermark & Footer Backlink
+   ========================================================================== */
+
+footer a[href*="amanprojects"] {
+    transition: color 0.2s ease, opacity 0.2s ease;
+}
+
+footer a[href*="amanprojects"]:hover {
+    color: #128c7e !important;
+    opacity: 1 !important;
+}
+
+/* Status Dot Animation */
+.status-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #25d366;
+    box-shadow: 0 0 8px #25d366;
+    animation: pulse-green 2s infinite;
+}
+.status-dot.offline {
+    background: #dc3545;
+    box-shadow: 0 0 8px #dc3545;
+    animation: none;
+}
+@keyframes pulse-green {
+    0%, 100% { box-shadow: 0 0 8px #25d366; }
+    50%       { box-shadow: 0 0 16px #25d366, 0 0 4px #25d366; }
+}
+
+/* Log Status Tags */
+.status-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    padding: 0.2rem 0.6rem;
+    border-radius: 50px;
+    font-size: 0.725rem;
+    font-weight: 700;
+}
+.status-tag.success {
+    background: rgba(37, 211, 102, 0.15);
+    color: #25d366;
+    border: 1px solid rgba(37, 211, 102, 0.3);
+}
+.status-tag.failed {
+    background: rgba(220, 53, 69, 0.15);
+    color: #dc3545;
+    border: 1px solid rgba(220, 53, 69, 0.3);
+}
+
+/* URL Preview Box */
+#generatedUrlPreview {
+    cursor: pointer;
+    transition: background 0.2s;
+}
+#generatedUrlPreview:hover {
+    background: #1a1a2e !important;
+}
