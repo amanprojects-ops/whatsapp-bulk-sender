@@ -60,7 +60,7 @@ A professional web-based WhatsApp message sender supporting 5 powerful API endpo
 1. **Download the project:**
 
    ```bash
-   git clone https://github.com/amanprojects/whatsapp-bulk-sender.git
+   git clone https://github.com/amanprojects-ops/whatsapp-bulk-sender.git
    cd whatsapp-bulk-sender
    ```
 
